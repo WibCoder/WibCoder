@@ -26,11 +26,14 @@ jobs:
             });
             const lines = [];
             for (const e of events) {
-              if (e.type !== 'PushEvent') continue;
-              if (!Array.isArray(e.payload.commits)) continue;
-              for (const c of e.payload.commits) {
-                const msg = c.message.split('\n')[0];
-                lines.push(`${c.sha.slice(0, 7)}  ${e.repo.name.split('/')[1].padEnd(14)}  ${msg.slice(0, 60)}`);
+              if (e.type !== 'PushEvent' || !e.payload.head) continue;
+              const [owner, repo] = e.repo.name.split('/');
+              try {
+                const { data: c } = await github.rest.repos.getCommit({ owner, repo, ref: e.payload.head });
+                const msg = c.commit.message.split('\n')[0];
+                lines.push(`${e.payload.head.slice(0, 7)}  ${repo.padEnd(14)}  ${msg.slice(0, 60)}`);
+              } catch (err) {
+                core.info(`skip ${e.repo.name}@${e.payload.head}: ${err.message}`);
               }
               if (lines.length >= 5) break;
             }
