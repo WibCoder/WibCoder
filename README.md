@@ -36,8 +36,7 @@
 ### Recent Commits
 
 <!-- RECENT:START -->
-<!-- 下面这段由 .github/workflows/profile.yml 每天自动更新，手动改会被覆盖 -->
 ```text
-（首次推送后由 GitHub Actions 自动填充）
+（暂无公开提交记录）
 ```
 <!-- RECENT:END -->
