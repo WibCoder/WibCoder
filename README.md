@@ -37,6 +37,8 @@
 
 <!-- RECENT:START -->
 ```text
-（暂无公开提交记录）
+80bc750  flowdrop        feat(v2.0.0): add in-browser MP4-to-WAV extraction and direc
+e51f950  GlassDock       chore: harden M1 shell (M1.5)
+d65843f  quick-handoff   License Quick Handoff under MIT
 ```
 <!-- RECENT:END -->
