@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 150" width="640" height="150">
+  <rect x="1" y="1" width="638" height="148" rx="12" fill="#161b22" stroke="#30363d"/>
+  <rect x="1" y="1" width="6" height="148" rx="3" fill="#5ea3f7"/>
+  <text x="28" y="46" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#5ea3f7">GlassDock</text>
+  <text x="28" y="80" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e6edf3">本地 AI Agent 与配额 Dock（Windows）</text>
+  <text x="28" y="106" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#8b95ab">开源 · Local-first · M1 alpha</text>
+  <circle cx="36" cy="132" r="5" fill="#dea584"/>
+  <text x="50" y="137" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b95ab">Rust</text>
+</svg>

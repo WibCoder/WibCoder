@@ -1,0 +1,60 @@
+name: Update profile README
+
+on:
+  schedule:
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build recent commits block
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { data: events } = await github.rest.activity.listPublicEventsForUser({
+              username: context.repo.owner,
+              per_page: 30,
+            });
+            const lines = [];
+            for (const e of events) {
+              if (e.type !== 'PushEvent') continue;
+              for (const c of e.payload.commits) {
+                const msg = c.message.split('\n')[0];
+                lines.push(`${c.sha.slice(0, 7)}  ${e.repo.name.split('/')[1].padEnd(14)}  ${msg.slice(0, 60)}`);
+              }
+              if (lines.length >= 5) break;
+            }
+            const body = lines.length
+              ? lines.slice(0, 5).join('\n')
+              : '（暂无公开提交记录）';
+            core.exportVariable('RECENT_BODY', body);
+
+      - name: Write README
+        run: |
+          python3 - <<'PY'
+          import os, re
+          body = os.environ['RECENT_BODY']
+          with open('README.md', encoding='utf-8') as f:
+              readme = f.read()
+          block = '<!-- RECENT:START -->\n```text\n' + body + '\n```\n<!-- RECENT:END -->'
+          readme = re.sub(r'<!-- RECENT:START -->.*<!-- RECENT:END -->', block, readme, flags=re.S)
+          with open('README.md', 'w', encoding='utf-8') as f:
+              f.write(readme)
+          PY
+
+      - name: Commit if changed
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          git diff --cached --quiet || git commit -m 'chore: update recent commits'
+          git push
