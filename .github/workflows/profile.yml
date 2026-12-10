@@ -27,6 +27,7 @@ jobs:
             const lines = [];
             for (const e of events) {
               if (e.type !== 'PushEvent') continue;
+              if (!Array.isArray(e.payload.commits)) continue;
               for (const c of e.payload.commits) {
                 const msg = c.message.split('\n')[0];
                 lines.push(`${c.sha.slice(0, 7)}  ${e.repo.name.split('/')[1].padEnd(14)}  ${msg.slice(0, 60)}`);
