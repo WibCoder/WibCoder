@@ -37,8 +37,10 @@
 
 <!-- RECENT:START -->
 ```text
+a1792fe  flowdrop        fix(ui): show friendly Chinese reload banner and stop batch 
+0e27988  flowdrop        fix(google-flow): auto-dodge panel overlap for right-column 
+dd99c4e  WibCoder        fix: skip push events without commit list in profile workflo
 80bc750  flowdrop        feat(v2.0.0): add in-browser MP4-to-WAV extraction and direc
 e51f950  GlassDock       chore: harden M1 shell (M1.5)
-d65843f  quick-handoff   License Quick Handoff under MIT
 ```
 <!-- RECENT:END -->
