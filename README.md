@@ -20,8 +20,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/WibCoder/GlassDock"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/GlassDock-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/GlassDock-light.svg" /><img src="assets/cards/GlassDock-light.svg" width="49%" alt="WibCoder/GlassDock" /></picture></a>
-  <a href="https://github.com/WibCoder/MiVoice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/MiVoice-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/MiVoice-light.svg" /><img src="assets/cards/MiVoice-light.svg" width="49%" alt="WibCoder/MiVoice" /></picture></a>
+  <a href="https://github.com/WibCoder/GlassDock"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/glassdock-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/glassdock-light.svg" /><img src="assets/cards/glassdock-light.svg" width="49%" alt="WibCoder/GlassDock" /></picture></a>
+  <a href="https://github.com/WibCoder/MiVoice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/mivoice-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/mivoice-light.svg" /><img src="assets/cards/mivoice-light.svg" width="49%" alt="WibCoder/MiVoice" /></picture></a>
 </p>
 
 <p align="center">
