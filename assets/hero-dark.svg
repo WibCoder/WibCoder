@@ -17,7 +17,7 @@
   <g transform="translate(72,102)">
     <text x="0" y="0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="72" font-weight="700" fill="url(#title)">WibCoder</text>
     <text x="4" y="52" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#c9d1e0">Local-first AI tools · Build in Public</text>
-    <text x="4" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#8b95ab">让 AI 工具在本地跑起来：扩展、Dock、语音与交接</text>
+    <text x="4" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#8b95ab">让 AI 工具在本地跑起来：扩展、Dock、语音、交接与 Rust 实验</text>
   </g>
   <g transform="translate(1000,128)" fill="none" stroke="#a89bff" stroke-width="6" stroke-linecap="round" opacity="0.9">
     <path d="M0 24 L24 0 L48 24"/>
