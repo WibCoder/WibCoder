@@ -40,6 +40,13 @@
 | [x-gif-saver](https://github.com/WibCoder/x-gif-saver) | ![★](https://img.shields.io/github/stars/WibCoder/x-gif-saver?style=flat-square&label=%E2%98%85&color=16a34a&labelColor=f0f2f8) | 把 X 动图/视频本地保存为真正的 GIF（MV3 扩展） |
 | [quick-handoff](https://github.com/WibCoder/quick-handoff) | ![★](https://img.shields.io/github/stars/WibCoder/quick-handoff?style=flat-square&label=%E2%98%85&color=0097b2&labelColor=f0f2f8) | 一屏式任务交接 Skill（for Codex） |
 
+## 交流 / Feedback
+
+欢迎通过本仓库的 [GitHub Issues](https://github.com/WibCoder/WibCoder/issues) 公开交流想法、反馈与建议。
+Feel free to share ideas, feedback, or suggestions via [GitHub Issues](https://github.com/WibCoder/WibCoder/issues).
+
+---
+
 ### Recent Commits
 
 <!-- RECENT:START -->
