@@ -51,10 +51,10 @@ Feel free to share ideas, feedback, or suggestions via [GitHub Issues](https://g
 
 <!-- RECENT:START -->
 ```text
+7aa4d14  MiVoice         docs: add CONTRIBUTING with Conventional Commits convention
+212af42  rust-jinpingmei  docs: 补充 Conventional Commits 提交约定
+383206d  flowdrop        ci: add GitHub Actions build and validation workflow
 6ef28a1  rust-jinpingmei  Normalize source line endings to LF for reproducible Pages b
 a1792fe  flowdrop        fix(ui): show friendly Chinese reload banner and stop batch 
-0e27988  flowdrop        fix(google-flow): auto-dodge panel overlap for right-column 
-dd99c4e  WibCoder        fix: skip push events without commit list in profile workflo
-80bc750  flowdrop        feat(v2.0.0): add in-browser MP4-to-WAV extraction and direc
 ```
 <!-- RECENT:END -->
